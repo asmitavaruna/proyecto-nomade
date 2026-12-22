@@ -47,7 +47,7 @@ export default function AppLayout({
       >
         <img
           src="/nomad-primary.svg"
-          alt="Project NOMAD Logo"
+          alt="Proyecto Nomade Logo"
           className={compact ? 'h-12 w-12 object-contain' : 'h-40 w-40 object-contain'}
         />
         <h1
@@ -56,8 +56,11 @@ export default function AppLayout({
             compact ? 'text-2xl' : 'text-5xl'
           )}
         >
-          Command Center
+          Proyecto Nomade
         </h1>
+        <p className={classNames('text-text-secondary text-center', compact ? 'text-sm' : 'text-lg')}>
+          Manual de Supervivencia Latina Absoluta
+        </p>
       </div>
       <hr className={
         classNames(
