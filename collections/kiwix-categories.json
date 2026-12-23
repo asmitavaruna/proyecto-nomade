@@ -700,6 +700,39 @@
           ]
         }
       ]
+    },
+    {
+      "name": "Supervivencia en español",
+      "slug": "supervivencia-es",
+      "icon": "IconLeaf",
+      "description": "Recursos en español para supervivencia, primeros auxilios y preparación para emergencias.",
+      "language": "es",
+      "tiers": [
+        {
+          "name": "Esencial",
+          "slug": "supervivencia-es-esencial",
+          "description": "Recursos básicos en español para supervivencia y primeros auxilios. Empieza aquí.",
+          "recommended": true,
+          "resources": [
+            {
+              "id": "wikipedia_es_medicine_nopic",
+              "version": "2026-10",
+              "title": "Wikipedia Español - Medicina",
+              "description": "Medicina y primeros auxilios en español, útil para supervivencia y emergencias.",
+              "url": "https://download.kiwix.org/zim/wikipedia/wikipedia_es_medicine_nopic_2026-10.zim",
+              "size_mb": 163
+            },
+            {
+              "id": "wikipedia_es_climate-change_maxi",
+              "version": "2026-07",
+              "title": "Wikipedia Español - Cambio Climático",
+              "description": "Cambio climático y medio ambiente en español, útil para supervivencia.",
+              "url": "https://download.kiwix.org/zim/wikipedia/wikipedia_es_climate-change_maxi_2026-07.zim",
+              "size_mb": 71
+            }
+          ]
+        }
+      ]
     }
   ]
 }
